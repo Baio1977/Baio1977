@@ -1,15 +1,15 @@
 <div align="center">
 
-# 👋 Hi, I'm [Baio1977](https://github.com/Baio1977)
+# 👋 Hi, I'm [Baio1977](https://github.com)
 
 **Hackintosh, macOS, Kext & ACPI Patching Enthusiast** 
 
 <br>
 
-> *Hi, I'm just a regular user with a deep passion for Hackintosh, which pushed me to explore many fields that were completely unknown to me at first, such as GitHub, ACPI, C++, and much more.*  
-> *All of this has kept pushing me further...*
->
-> **NEVER give up, follow your passions, and trust your instincts: nothing is impossible if you truly want it.**
+*Hi, I'm just a regular user with a deep passion for Hackintosh, which pushed me to explore many fields that were completely unknown to me at first, such as GitHub, ACPI, C++, and much more.*  
+*All of this has kept pushing me further...*
+
+**NEVER give up, follow your passions, and trust your instincts: nothing is impossible if you truly want it.**
 
 <br>
 
@@ -27,3 +27,4 @@
 </p>
 
 </div>
+
