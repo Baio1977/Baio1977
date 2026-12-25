@@ -13,14 +13,14 @@
 
 <br>
 
-<a href="https://github.com">
-  <img src="https://shields.io" alt="Repositories" />
+<a href="https://github.com/Baio1977">
+  <img src="https://img.shields.io/badge/Repositories-Baio1977-informational?style=for-the-badge&logo=apple&logoColor=white&color=2ea44f" alt="Repositories" />
 </a>
-<a href="https://t.me">
-  <img src="https://shields.io" alt="Telegram" />
+<a href="https://t.me/Baio1977">
+  <img src="https://img.shields.io/badge/Telegram-Baio1977-informational?style=for-the-badge&logo=telegram&logoColor=white&color=26A5E4" alt="Telegram" />
 </a>
-<a href="https://paypal.com">
-  <img src="https://shields.io" alt="PayPal" />
+<a href="https://paypal.me/Baio1977">
+  <img src="https://img.shields.io/badge/PayPal-Supportami-informational?style=for-the-badge&logo=paypal&logoColor=white&color=00457C" alt="PayPal" />
 </a>
 
 ---
@@ -28,8 +28,8 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165em" src="https://vercel.app" alt="Baio1977's GitHub stats" />
-  <img height="165em" src="https://vercel.app" alt="Top Langs" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Baio1977&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Baio1977&layout=compact&theme=tokyonight&hide_border=true" alt="Top Langs" />  
 </p>
 
 </div>
