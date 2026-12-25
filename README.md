@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hi, I'm [Baio1977](https://github.com)
+# 👋 Hi, I'm <a href="https://github.com">Baio1977</a>
 
 **Hackintosh, macOS, Kext & ACPI Patching Enthusiast** 
 
@@ -13,9 +13,15 @@
 
 <br>
 
-[![Repositories](https://shields.io)](https://github.com)
-[![Telegram](https://shields.io)](https://t.me)
-[![PayPal](https://shields.io)](https://paypal.com)
+<a href="https://github.com">
+  <img src="https://shields.io" alt="Repositories" />
+</a>
+<a href="https://t.me">
+  <img src="https://shields.io" alt="Telegram" />
+</a>
+<a href="https://paypal.com">
+  <img src="https://shields.io" alt="PayPal" />
+</a>
 
 ---
 
@@ -27,4 +33,3 @@
 </p>
 
 </div>
-
