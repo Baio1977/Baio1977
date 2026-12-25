@@ -1,14 +1,29 @@
 <div align="center">
-  
-# [Baio1977](https://github.com/Baio1977)
 
-[![](https://img.shields.io/badge/Repositories-Baio1977-informational?style=flat&logo=apple&logoColor=white&color=9debeb)](https://github.com/Baio1977?tab=repositories)
-[![](https://img.shields.io/badge/Telegram-HackintoshLifeIT-informational?style=flat&logo=telegram&logoColor=white&color=5fb659)](https://t.me/HackintoshLife_it)
-[![](https://img.shields.io/badge/PayPal-HackintoshLifeIT-informational?style=flat&logo=paypal&logoColor=white&color=00B2EE)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=RWBVVWL8H9JC2&source=url)
+# 👋 Hi, I'm [Baio1977](https://github.com/Baio1977)
 
-## Stats
+**Hackintosh, macOS, Kext & ACPI Patching Enthusiast** 
 
-![Baio1977's github stats](https://github-readme-stats.vercel.app/api?username=Baio1977&show_icons=true&theme=tokyonight)- ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Baio1977&show_icons=true&theme=tokyonight)
- 
+<br>
+
+> *Hi, I'm just a regular user with a deep passion for Hackintosh, which pushed me to explore many fields that were completely unknown to me at first, such as GitHub, ACPI, C++, and much more.*  
+> *All of this has kept pushing me further...*
+>
+> **NEVER give up, follow your passions, and trust your instincts: nothing is impossible if you truly want it.**
+
+<br>
+
+[![Repositories](https://shields.io)](https://github.com/Baio1977?tab=repositories)
+[![Telegram](https://shields.io)](https://t.me)
+[![PayPal](https://shields.io)](https://paypal.com)
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img height="165em" src="https://vercel.app" alt="Baio1977's GitHub stats" />
+  <img height="165em" src="https://vercel.app" alt="Top Langs" />
+</p>
 
 </div>
