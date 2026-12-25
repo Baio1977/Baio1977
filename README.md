@@ -13,7 +13,7 @@
 
 <br>
 
-[![Repositories](https://shields.io)](https://github.com/Baio1977?tab=repositories)
+[![Repositories](https://shields.io)](https://github.com)
 [![Telegram](https://shields.io)](https://t.me)
 [![PayPal](https://shields.io)](https://paypal.com)
 
