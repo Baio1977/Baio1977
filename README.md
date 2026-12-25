@@ -28,8 +28,8 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Baio1977&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Baio1977&layout=compact&theme=tokyonight&hide_border=true" alt="Top Langs" />  
+  <img height="170em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Baio1977&theme=tokyonight" />
+  <img height="170em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Baio1977&theme=tokyonight" alt="Top Langs" />  
 </p>
 
 </div>
